@@ -21,3 +21,12 @@ Embedded C/C++ node that reads an MPU6050 over **I2C**, samples at **10 Hz** fro
 ## Limitations (simulation)
 No real hardware, noise or brown-out behaviour is modelled. Next step: port to STM32/ESP32
 and add SPI logging to an SD card.
+
+
+## 📚 Study Notes
+
+Detailed revision notes covering the project architecture, MPU6050,
+I2C communication, Timer1 interrupts, UART telemetry, checksum
+validation, watchdog timer, Python log verification, and interview questions.
+
+📖 [Read the Complete Study Notes](./study_nodes.md)
